@@ -5,6 +5,7 @@
 ## Zespół
 - Adrian Kuśmirek — GitHub: `Kusmir1999`
 - Maciej Mazanek — GitHub: `Mazan466`
+- Marcin Mateja - GitHub: `Marcinoo99`
 
 Nazwa zespołu: **PETVET**  
 Temat: system wspierający obsługę przychodni weterynaryjnej zajmującej się profilaktyką, diagnostyką i leczeniem zwierząt domowych, przede wszystkim psów i kotów.
